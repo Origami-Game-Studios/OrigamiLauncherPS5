@@ -1,2 +1,2 @@
 # OrigamiLauncherPS5
-Origami Launcher built for Jailbroken PS4 and PS5.
+-# This app is closed source.
