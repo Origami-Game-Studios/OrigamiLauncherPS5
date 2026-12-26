@@ -2,8 +2,8 @@
 {
   "titleid": "ORIG00000",
   "name": "Origami Launcher",
-  "kind": "game",
-  "category": "games",
+  "kind": "tool",
+  "category": "utilities"
   "description": "An upcoming PlayStation 5 gaming environment that launches a Linux-based virtual machine, allowing users to play games within the virtualized environment.",
   "license": null,
   "author": "Origami",
