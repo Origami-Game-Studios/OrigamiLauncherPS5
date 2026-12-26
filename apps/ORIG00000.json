@@ -1,10 +1,12 @@
+
 {
   "titleid": "ORIG00000",
   "name": "Origami Launcher",
-  "kind": "tool",
-  "category": "utilities",
-  "description": "An upcoming PlayStation 5 homebrew launcher developed by Origami Studios.",
-  "author": "Origami Studios",
+  "kind": "game",
+  "category": "games",
+  "description": "An upcoming PlayStation 5 gaming environment that launches a Linux-based virtual machine, allowing users to play games within the virtualized environment.",
+  "license": null,
+  "author": "Origami",
   "version": null,
   "source_repo": null,
   "artifact_url": null,
